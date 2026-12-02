@@ -10,7 +10,7 @@
 <a href="https://tejas-suryawanshi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/tejassuryawanshi01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-**Nashik, Maharashtra, India** · 
+**Nashik, Maharashtra, India**  
 </div>
 
 ---
