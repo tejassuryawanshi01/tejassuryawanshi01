@@ -1,207 +1,200 @@
+<!-- Profile README inspired by a proof-focused, editorial portfolio layout. -->
+
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Tejas%20Baliram%20Suryawanshi&fontSize=38&fontAlignY=38&color=0:0d1117,45:0e4429,100:3fb950&desc=Generative%20AI%20%7C%20Applied%20AI%2FML%20%7C%20Python&descAlignY=60&descAlign=50" width="100%" alt="Tejas Baliram Suryawanshi — Generative AI, Applied AI/ML, Python" />
 
-# 👋 Hi, I'm Tejas Baliram Suryawanshi
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=3FB950&center=true&vCenter=true&width=780&lines=Computer+Science+Engineering+Graduate;Python+Developer+%7C+Generative+AI+Engineer;LLM+Applications+%7C+RAG+%7C+AI+Agents;Building+practical+AI+applications" alt="Profile focus" />
 
-### Computer Science Engineering Graduate | Python Developer | Generative AI & AI/ML Engineer
+<a href="mailto:tejassuryawanshi0001@gmail.com"><img src="https://img.shields.io/badge/Contact-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact by email" /></a>
+<a href="https://linkedin.com/in/tejassuryawanshi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://tejas-suryawanshi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/tejassuryawanshi01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Building+Generative+AI+Applications;LLM+Applications+%7C+RAG+Systems;AI+Agents+%7C+Agentic+AI;Python+%7C+Machine+Learning+%7C+NLP" alt="Profile focus" />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tejas-suryawanshi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejassuryawanshi)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejassuryawanshi0001@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejassuryawanshi01)
-
-📍 Nashik, Maharashtra, India
-
+**Nashik, Maharashtra, India** · [+91 8698772125](tel:+918698772125)
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">🧠 What I focus on</h2>
 
-I’m a **Computer Science Engineering graduate**, **Python Developer**, and **Generative AI / AI/ML Engineer** interested in building practical, reliable AI applications.
+<table align="center" width="100%">
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>Generative AI</h3>
+<p align="left">LLM-powered applications, prompt engineering, structured outputs, function calling, and conversational AI.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>RAG & Agentic AI</h3>
+<p align="left">Retrieval-augmented generation, embeddings, hybrid search, vector stores, AI agents, and multi-step workflows.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>Applied AI/ML</h3>
+<p align="left">Python-based machine learning, NLP, OCR, computer vision, and data-driven applications.</p>
+</td>
+</tr>
+</table>
 
-My focus is on **LLM applications, Retrieval-Augmented Generation (RAG), AI agents, agentic workflows, machine learning, and NLP**. I enjoy taking AI projects from prompt and data design through retrieval, model integration, and application delivery.
-
-- 🤖 Building with Generative AI and LLM APIs
-- 🔎 Exploring RAG, embeddings, and hybrid search
-- 🧩 Developing AI agents and agentic AI workflows
-- 🐍 Focused on Python and AI application development
-- 📄 Published research on an AI healthcare assistant
+<p align="center"><b>Currently focused on:</b> Python Developer · Generative AI Engineer · AI/ML Engineer · LLM Applications · RAG · AI Agents</p>
 
 ---
 
-## 🧠 Areas of Focus
+<h2 align="center">🚀 Selected AI Projects</h2>
 
-<table>
+<table align="center" width="100%">
 <tr>
-<td width="33%" valign="top">
-
-### Generative AI
-LLM applications, prompt engineering, structured outputs, function calling, conversational AI, and model API integration.
-
+<td width="50%" valign="top">
+<h3>🏥 MediPulse AI</h3>
+<p><b>AI Healthcare Assistant</b></p>
+<p><code>Python</code> <code>OCR</code> <code>NLP</code> <code>AI Agents</code> <code>Neon PostgreSQL</code></p>
+<ul>
+<li>Designed an AI healthcare platform with AI doctor agents and multi-turn symptom consultations.</li>
+<li>Built an OCR and NLP medical-report extraction pipeline for structured lab-report parsing.</li>
+<li>Integrated voice assistance and nearby doctor recommendations.</li>
+<li>Connected report processing to Neon PostgreSQL for structured data and diagnostic guidance.</li>
+</ul>
 </td>
-<td width="33%" valign="top">
-
-### RAG & Agentic AI
-Retrieval-augmented generation, embeddings, semantic and hybrid search, vector stores, AI agents, and multi-step workflows.
-
+<td width="50%" valign="top">
+<h3>💬 LLM Conversational AI Chatbot</h3>
+<p><b>Generative AI Application</b></p>
+<p><code>Python</code> <code>OpenAI API</code> <code>GPT-4.1 Mini</code> <code>Prompt Engineering</code></p>
+<ul>
+<li>Developed a multi-turn conversational assistant using the OpenAI API.</li>
+<li>Used structured prompts to preserve dialogue context across sessions.</li>
+<li>Configured token and temperature parameters and added API error handling.</li>
+<li>Designed prompt templates for consistent responses across user queries.</li>
+</ul>
 </td>
-<td width="33%" valign="top">
-
-### AI/ML & Python
-Machine learning, NLP, computer vision, OCR, data analysis, and Python-based AI application development.
-
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📰 Fake News Detection Engine</h3>
+<p><b>Machine Learning & NLP</b></p>
+<p><code>Python</code> <code>Scikit-learn</code> <code>TF-IDF</code> <code>Logistic Regression</code> <code>Streamlit</code></p>
+<ul>
+<li>Trained an NLP classification pipeline to categorize news articles as real or fabricated.</li>
+<li>Applied text preprocessing and TF-IDF vectorization.</li>
+<li>Built an interactive interface to display predictions and confidence scores.</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>👁️ Real-Time Facial Stress Detection</h3>
+<p><b>Computer Vision</b></p>
+<p><code>MediaPipe Face Mesh</code> <code>Chart.js</code> <code>JavaScript</code></p>
+<ul>
+<li>Built a browser-based system for real-time facial landmark and micro-expression tracking.</li>
+<li>Used facial analysis for continuous stress-level estimation.</li>
+<li>Visualized live stress trends and landmark metrics.</li>
+</ul>
 </td>
 </tr>
 </table>
 
 ---
 
-## 🚀 Featured AI Projects
+<h2 align="center">💼 Experience</h2>
 
-### 🏥 MediPulse AI — AI Healthcare Assistant
-**Python · AI Agents · NLP · OCR · Neon PostgreSQL**
-
-- Architected an AI healthcare platform with AI doctor agents and multi-turn symptom consultations.
-- Built an OCR and NLP medical-report extraction pipeline for structured lab-report parsing.
-- Integrated voice assistance and nearby doctor recommendations.
-- Used Neon PostgreSQL to support report processing and intelligent diagnostic guidance.
-
-### 💬 LLM Conversational AI Chatbot
-**Python · OpenAI API · GPT-4.1 Mini · Prompt Engineering**
-
-- Developed a multi-turn conversational assistant using the OpenAI API.
-- Used structured system prompts to preserve dialogue context across sessions.
-- Configured token and temperature parameters and implemented API error handling.
-- Designed prompt templates to support consistent, low-latency responses.
-
-### 📰 Fake News Detection Engine
-**Python · Scikit-learn · TF-IDF · Logistic Regression · Streamlit**
-
-- Trained an NLP text-classification pipeline to classify news articles as real or fabricated.
-- Applied automated text preprocessing and TF-IDF vectorization.
-- Created an interactive Streamlit interface for predictions and confidence scores.
-
-### 👁️ Real-Time Facial Stress Detection
-**MediaPipe Face Mesh · Computer Vision · Chart.js**
-
-- Built a browser-based application for facial landmark and micro-expression tracking.
-- Used real-time facial analysis for stress-level estimation.
-- Visualized stress trends and landmark metrics through live charts.
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Python Programming Intern</h3>
+<p><b>YBI Foundation</b> · Remote · August 2024</p>
+<ul>
+<li>Engineered modular Python automation and data-processing scripts using data structures, file handling, and OOP.</li>
+<li>Streamlined repetitive input parsing and structured output generation.</li>
+<li>Implemented input validation and exception handling to improve script reliability.</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>Open Source Contributor</h3>
+<p><b>Open Source Connect Global 2026</b> · Remote · February 2026</p>
+<ul>
+<li>Contributed code enhancements, bug fixes, and documentation updates.</li>
+<li>Collaborated using Git branches, pull-request reviews, and clean-code workflows.</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Generative AI & LLM Technologies
-
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B4FBB?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![CrewAI](https://img.shields.io/badge/CrewAI-111827?style=for-the-badge)
-
-- **LLM providers:** OpenAI, Anthropic Claude, Google Gemini, OpenRouter
-- **Prompting:** Zero-shot, few-shot, chain-of-thought, structured outputs
-- **LLM capabilities:** Function calling, tool use, conversational context
-- **RAG & orchestration:** LangChain, LlamaIndex, LangGraph, CrewAI
-- **Embeddings & retrieval:** Sentence-Transformers, dense embeddings, hybrid search (dense + BM25)
-- **Vector databases & evaluation:** ChromaDB, FAISS, Pinecone, RAGAS
-- **Hugging Face:** Transformers, Datasets
-
-## 📊 AI/ML & Data Science
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-`Machine Learning` `NLP` `TF-IDF` `Computer Vision` `OCR` `MediaPipe` `Exploratory Data Analysis` `Power BI` `Excel`
-
-*PyTorch and TensorFlow: foundations.*
-
-## 🐍 Python & AI Application Tools
-
-`Python` `FastAPI` `Streamlit` `Gradio` `NumPy` `Pandas` `Scikit-learn` `REST APIs` `JSON`
-
-## 🧰 Additional Technical Skills
-
-- **Languages:** Python, SQL, JavaScript (ES6+), TypeScript, PHP, HTML5, CSS3
-- **Databases:** PostgreSQL (Neon), MySQL, SQLite
-- **Tools:** Git, GitHub, Docker, VS Code, Postman
-- **Other technologies:** Tailwind CSS, Bootstrap
-
----
-
-## 💼 Experience
-
-### Python Programming Intern — YBI Foundation
-**August 2024 · Remote**
-
-- Engineered modular Python automation and data-processing scripts using data structures, file handling, and object-oriented programming.
-- Streamlined repetitive input parsing and structured output generation.
-- Implemented input validation and exception handling to improve reliability and reduce runtime errors.
-
-### Open Source Contributor — Open Source Connect Global 2026
-**February 2026 · Remote**
-
-- Contributed code enhancements, bug fixes, and documentation updates across collaborative repositories.
-- Followed Git branching, pull-request review, and clean-code workflows.
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology (B.Tech) in Computer Science and Engineering**  
-Sandip University · Nashik, Maharashtra · August 2023 – May 2026
-
-**Diploma in Computer Technology**  
-KBH Polytechnic · Malegaon-Nashik, Maharashtra · August 2020 – May 2023
-
----
-
-## 📄 Publication
-
-**“AI Healthcare Assistant using Machine Learning and NLP”**  
-*International Journal of Science, Strategic Management and Technology · 2026*
-
-[![DOI](https://img.shields.io/badge/DOI-10.55041%2Fijsmt.v2i2.001-3FB950?style=for-the-badge)](https://doi.org/10.55041/ijsmt.v2i2.001)
-
----
-
-## 🏆 Certifications & Workshops
-
-- **AI Fundamentals (ASCEND)** — Accenture & FutureSkills Prime, 2025
-- **Data Science & Analytics** — HP LIFE
-- **AI for Beginners** — HP LIFE
-- **GenImpact Workshop** — Sandip University
-
----
-
-## 📊 GitHub Statistics
+<h2 align="center">🧰 AI & Engineering Toolkit</h2>
 
 <div align="center">
+<p><b>Generative AI & LLMs</b></p>
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Anthropic Claude" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 
+<p><b>RAG & Agentic AI</b></p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+<img src="https://img.shields.io/badge/LlamaIndex-6B4FBB?style=for-the-badge" alt="LlamaIndex" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
+<img src="https://img.shields.io/badge/CrewAI-111827?style=for-the-badge" alt="CrewAI" />
+<img src="https://img.shields.io/badge/ChromaDB-5B43D6?style=for-the-badge" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS" />
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" />
+
+<p><b>Machine Learning & Data</b></p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+</div>
+
+- **LLM providers:** OpenAI, Anthropic Claude, Google Gemini, OpenRouter
+- **Prompt engineering:** Zero-shot, few-shot, chain-of-thought, structured outputs, function calling and tool use
+- **RAG & orchestration:** LangChain, LlamaIndex, LangGraph, CrewAI, RAGAS
+- **Embeddings & retrieval:** Sentence-Transformers, dense embeddings, hybrid search (dense + BM25)
+- **Vector stores:** ChromaDB, FAISS, Pinecone
+- **AI/ML:** Scikit-learn, PyTorch/TensorFlow foundations, NLP, TF-IDF, computer vision, OCR, MediaPipe
+- **Data:** NumPy, Pandas, EDA, Power BI, Excel
+- **Python tools:** FastAPI, Streamlit, Gradio, REST APIs, JSON
+- **Other skills:** SQL, JavaScript, TypeScript, PHP, PostgreSQL (Neon), MySQL, SQLite, Git, GitHub, Docker, VS Code, Postman
+
+---
+
+<h2 align="center">📚 Research & Education</h2>
+
+<table align="center" width="100%">
+<tr>
+<td width="55%" valign="top">
+<h3>International Journal Publication · 2026</h3>
+<p><b>“AI Healthcare Assistant using Machine Learning and NLP”</b></p>
+<p>International Journal of Science, Strategic Management and Technology</p>
+<a href="https://doi.org/10.55041/ijsmt.v2i2.001">DOI: 10.55041/ijsmt.v2i2.001</a>
+</td>
+<td width="45%" valign="top">
+<h3>Education</h3>
+<p><b>B.Tech, Computer Science and Engineering</b><br />Sandip University · Nashik · Aug 2023 – May 2026</p>
+<p><b>Diploma, Computer Technology</b><br />KBH Polytechnic · Malegaon-Nashik · Aug 2020 – May 2023</p>
+</td>
+</tr>
+</table>
+
+**Certifications & workshops:** AI Fundamentals (ASCEND) — Accenture & FutureSkills Prime (2025) · Data Science & Analytics — HP LIFE · AI for Beginners — HP LIFE · GenImpact Workshop — Sandip University
+
+---
+
+<h2 align="center">📊 GitHub Activity</h2>
+
+<div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=tejassuryawanshi01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejassuryawanshi01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejassuryawanshi01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 <br /><br />
-
 <img src="https://streak-stats.demolab.com?user=tejassuryawanshi01&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
 </div>
 
 ---
 
 <div align="center">
 
-### Let’s connect
+**Interested in Generative AI, applied machine learning, and Python engineering opportunities.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejassuryawanshi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tejas-suryawanshi.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejassuryawanshi0001@gmail.com)
+[Email](mailto:tejassuryawanshi0001@gmail.com) · [LinkedIn](https://linkedin.com/in/tejassuryawanshi) · [Portfolio](https://tejas-suryawanshi.vercel.app) · [GitHub](https://github.com/tejassuryawanshi01)
 
-*Building practical AI applications with Python, Generative AI, and machine learning.*
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0d1117,45:0e4429,100:3fb950" width="100%" alt="" />
 
 </div>
