@@ -1,11 +1,11 @@
 <!-- Profile README inspired by a proof-focused, editorial portfolio layout. -->
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Tejas%20Baliram%20Suryawanshi&fontSize=38&fontAlignY=38&color=0:0d1117,45:0e4429,100:3fb950&desc=Generative%20AI%20%7C%20Applied%20AI%2FML%20%7C%20Python&descAlignY=60&descAlign=50" width="100%" alt="Tejas Baliram Suryawanshi — Generative AI, Applied AI/ML, Python" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Tejas%20Baliram%20Suryawanshi&fontSize=38&fontAlignY=38&color=0:0d1117,45:0e4429,100:3fb950&desc=Generative%20AI%20%7C%20Applied%20AI%2FML%20%7C%20Python&fontColor=ffffff&descSize=16&descAlignY=68" width="100%" alt="Tejas Baliram Suryawanshi" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=3FB950&center=true&vCenter=true&width=780&lines=Computer+Science+Engineering+Graduate;Python+Developer+%7C+Generative+AI+Engineer;LLM+Applications+%7C+RAG+%7C+AI+Agents;Building+practical+AI+applications" alt="Profile focus" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=3FB950&center=true&vCenter=true&width=780&lines=Computer+Science+Engineering+Graduate;Python+Developer;Generative+AI+Engineer;AI%2FML+Engineer;LLM+Applications+%26+RAG" alt="Typing introduction" />
 
-<a href="mailto:tejassuryawanshi0001@gmail.com"><img src="https://img.shields.io/badge/Contact-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact by email" /></a>
+<a href="mailto:tejassuryawanshi0001@gmail.com"><img src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email Tejas Suryawanshi" /></a>
 <a href="https://linkedin.com/in/tejassuryawanshi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://tejas-suryawanshi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/tejassuryawanshi01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -52,6 +52,7 @@
 <li>Integrated voice assistance and nearby doctor recommendations.</li>
 <li>Connected report processing to Neon PostgreSQL for structured data and diagnostic guidance.</li>
 </ul>
+<p><a href="https://ai-medical-agent-lovat.vercel.app/"><b>Live Demo</b></a> · <a href="https://github.com/Sumit12312299/MediPluse-AI"><b>GitHub</b></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>💬 LLM Conversational AI Chatbot</h3>
@@ -75,6 +76,7 @@
 <li>Applied text preprocessing and TF-IDF vectorization.</li>
 <li>Built an interactive interface to display predictions and confidence scores.</li>
 </ul>
+<p><a href="https://github.com/tejassuryawanshi01/Fake-News-Detection-using-ml"><b>GitHub</b></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>👁️ Real-Time Facial Stress Detection</h3>
@@ -85,6 +87,7 @@
 <li>Used facial analysis for continuous stress-level estimation.</li>
 <li>Visualized live stress trends and landmark metrics.</li>
 </ul>
+<p><a href="https://ai-stress-detection-system-mediapipe-1.onrender.com"><b>Live Demo</b></a> · <a href="https://github.com/tejassuryawanshi01/AI-Stress-Detection-System-Mediapipe"><b>GitHub</b></a></p>
 </td>
 </tr>
 </table>
@@ -174,7 +177,7 @@
 </tr>
 </table>
 
-**Certifications & workshops:** AI Fundamentals (ASCEND) — Accenture & FutureSkills Prime (2025) · Data Science & Analytics — HP LIFE · AI for Beginners — HP LIFE · GenImpact Workshop — Sandip University
+**Certifications & workshops:** AI Fundamentals (ASCEND) — Accenture & FutureSkills Prime (2025) · Data Science & Analytics — HP LIFE · AI for Beginners — HP LIFE · GenImpact Workshop — San...
 
 ---
 
